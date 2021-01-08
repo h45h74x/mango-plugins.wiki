@@ -77,7 +77,7 @@ Mango provides some helper functions for you to use in your plugin script. They 
 
 - `mango.get(url, [headers])`
 
-This function sents a GET request to `url`, and optionally you can pass in a second parameter `headers`. It returns an object with the following fields: `body`, `status_code`, and `headers`.
+This function sends a GET request to `url`, and optionally you can pass in a second parameter `headers`. It returns an object with the following fields: `body`, `status_code`, and `headers`.
 
 Example:
 
