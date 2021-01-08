@@ -96,6 +96,53 @@ mango.get('https://github.com');
 }
 ```
 
+- `mango.post(url, [headers])`
+
+This function sends a POST request to `url`. The request `body` can be defined with the second parameter, the third parameter `headers` is optional. It returns an object with the following fields: `body`, `status_code`, and `headers`.
+
+Example:
+
+```js
+mango.post('https://httpbin.org/anything', "Test Body", {"Header1": "Value1", "Header2": "Value2"});
+
+// sends the following data
+{ 
+  'data': 'Test Body'
+  'headers': { 
+    'Accept-Encoding': 'gzip, deflate',  
+    'Content-Length': '9',  
+    'Header1': 'Value1',  
+    'Header2': 'Value2',  
+    'Host': 'httpbin.org',  
+    'User-Agent': 'Crystal'
+    // ...
+  }
+}
+
+// receives the following data
+{
+  "status_code": 200,
+  "body": { 
+    'data': 'Test Body'
+    'headers': { 
+      'Accept-Encoding': 'gzip, deflate',  
+      'Content-Length': '9',  
+      'Header1': 'Value1',  
+      'Header2': 'Value2',  
+      'Host': 'httpbin.org',  
+      caf'User-Agent': 'Crystal'
+    },  
+    'json': null,  
+    'method': 'POST'
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Server": "gunicorn/19.9.0",
+    // ...
+  }
+}
+```
+
 - `mango.css(html, selector)`
 
 This function applies the CSS `selector` and returns an array of matched HTML elements. An empty array is returned when no match is found. 
