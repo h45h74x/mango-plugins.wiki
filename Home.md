@@ -1,1 +1,1 @@
-Welcome to the mango-plugins wiki!
+Welcome to the Mango plugins wiki!
